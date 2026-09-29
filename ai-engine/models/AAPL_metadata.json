@@ -1,0 +1,109 @@
+{
+  "ticker": "AAPL",
+  "best_model_name": "LGBM (isotonic)",
+  "model_type": "lgbm",
+  "calibration_method": "isotonic",
+  "n_features": 36,
+  "feature_names": [
+    "log_ret_1d",
+    "log_ret_3d",
+    "log_ret_5d",
+    "log_ret_10d",
+    "log_ret_lag_1",
+    "log_ret_lag_2",
+    "log_ret_lag_3",
+    "log_ret_lag_5",
+    "sma_10",
+    "ema_10",
+    "price_to_sma_10",
+    "price_to_ema_10",
+    "sma_20",
+    "ema_20",
+    "price_to_sma_20",
+    "price_to_ema_20",
+    "sma_50",
+    "ema_50",
+    "price_to_sma_50",
+    "price_to_ema_50",
+    "rsi_14",
+    "vol_5d",
+    "vol_20d",
+    "volume_ratio_20d",
+    "log_volume_change_1d",
+    "relative_return_1d",
+    "relative_return_5d",
+    "rolling_beta_20d",
+    "rolling_alpha_20d",
+    "news_sentiment_mean",
+    "news_sentiment_weighted",
+    "news_sentiment_std",
+    "news_impact_max",
+    "news_article_count",
+    "news_positive_ratio",
+    "news_negative_ratio"
+  ],
+  "cv_walk_forward_splits": 5,
+  "cv_metrics": {
+    "brier_score_mean": 0.2626,
+    "brier_score_std": 0.0104,
+    "accuracy_mean": 0.5433,
+    "roc_auc_mean": 0.5183,
+    "log_loss_mean": 0.7291
+  },
+  "test_metrics": {
+    "accuracy": 0.5165,
+    "precision": 0.5682,
+    "recall": 0.5,
+    "f1": 0.5319,
+    "roc_auc": 0.5712,
+    "brier_score": 0.2468,
+    "log_loss": 0.687,
+    "sample_count": 91
+  },
+  "decision_threshold": 0.5,
+  "top_features": [
+    {
+      "feature": "log_ret_1d",
+      "importance": 158.81613
+    },
+    {
+      "feature": "rolling_alpha_20d",
+      "importance": 151.08071
+    },
+    {
+      "feature": "log_volume_change_1d",
+      "importance": 151.068122
+    },
+    {
+      "feature": "log_ret_lag_1",
+      "importance": 147.48126
+    },
+    {
+      "feature": "vol_5d",
+      "importance": 113.180606
+    },
+    {
+      "feature": "log_ret_lag_5",
+      "importance": 112.959858
+    },
+    {
+      "feature": "log_ret_lag_3",
+      "importance": 103.816177
+    },
+    {
+      "feature": "rolling_beta_20d",
+      "importance": 102.756956
+    },
+    {
+      "feature": "price_to_sma_50",
+      "importance": 101.314993
+    },
+    {
+      "feature": "ema_50",
+      "importance": 93.064422
+    }
+  ],
+  "saved_model_path": "models\\AAPL_calibrated_model.joblib",
+  "calibration_curve_path": "reports\\AAPL_calibration_curve.png",
+  "trained_at": "2026-09-09T17:23:17.050344Z"
+}

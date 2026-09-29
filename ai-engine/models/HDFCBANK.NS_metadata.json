@@ -1,0 +1,109 @@
+{
+  "ticker": "HDFCBANK.NS",
+  "best_model_name": "LGBM (sigmoid)",
+  "model_type": "lgbm",
+  "calibration_method": "sigmoid",
+  "n_features": 36,
+  "feature_names": [
+    "log_ret_1d",
+    "log_ret_3d",
+    "log_ret_5d",
+    "log_ret_10d",
+    "log_ret_lag_1",
+    "log_ret_lag_2",
+    "log_ret_lag_3",
+    "log_ret_lag_5",
+    "sma_10",
+    "ema_10",
+    "price_to_sma_10",
+    "price_to_ema_10",
+    "sma_20",
+    "ema_20",
+    "price_to_sma_20",
+    "price_to_ema_20",
+    "sma_50",
+    "ema_50",
+    "price_to_sma_50",
+    "price_to_ema_50",
+    "rsi_14",
+    "vol_5d",
+    "vol_20d",
+    "volume_ratio_20d",
+    "log_volume_change_1d",
+    "relative_return_1d",
+    "relative_return_5d",
+    "rolling_beta_20d",
+    "rolling_alpha_20d",
+    "news_sentiment_mean",
+    "news_sentiment_weighted",
+    "news_sentiment_std",
+    "news_impact_max",
+    "news_article_count",
+    "news_positive_ratio",
+    "news_negative_ratio"
+  ],
+  "cv_walk_forward_splits": 5,
+  "cv_metrics": {
+    "brier_score_mean": 0.2547,
+    "brier_score_std": 0.0056,
+    "accuracy_mean": 0.513,
+    "roc_auc_mean": 0.5157,
+    "log_loss_mean": 0.7028
+  },
+  "test_metrics": {
+    "accuracy": 0.5252,
+    "precision": 0.3333,
+    "recall": 0.1786,
+    "f1": 0.2326,
+    "roc_auc": 0.4613,
+    "brier_score": 0.249,
+    "log_loss": 0.6911,
+    "sample_count": 139
+  },
+  "decision_threshold": 0.5,
+  "top_features": [
+    {
+      "feature": "volume_ratio_20d",
+      "importance": 112.673038
+    },
+    {
+      "feature": "log_ret_lag_3",
+      "importance": 96.157264
+    },
+    {
+      "feature": "rolling_beta_20d",
+      "importance": 88.716844
+    },
+    {
+      "feature": "log_ret_lag_5",
+      "importance": 68.33993
+    },
+    {
+      "feature": "relative_return_1d",
+      "importance": 65.356411
+    },
+    {
+      "feature": "log_ret_lag_1",
+      "importance": 59.988588
+    },
+    {
+      "feature": "sma_50",
+      "importance": 59.423603
+    },
+    {
+      "feature": "log_ret_1d",
+      "importance": 54.299728
+    },
+    {
+      "feature": "sma_10",
+      "importance": 48.799508
+    },
+    {
+      "feature": "ema_10",
+      "importance": 46.84838
+    }
+  ],
+  "saved_model_path": "models\\HDFCBANK.NS_calibrated_model.joblib",
+  "calibration_curve_path": "reports\\HDFCBANK.NS_calibration_curve.png",
+  "trained_at": "2026-09-12T05:38:52.537743Z"
+}

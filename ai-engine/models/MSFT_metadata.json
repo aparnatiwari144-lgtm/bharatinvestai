@@ -1,0 +1,109 @@
+{
+  "ticker": "MSFT",
+  "best_model_name": "LGBM (sigmoid)",
+  "model_type": "lgbm",
+  "calibration_method": "sigmoid",
+  "n_features": 36,
+  "feature_names": [
+    "log_ret_1d",
+    "log_ret_3d",
+    "log_ret_5d",
+    "log_ret_10d",
+    "log_ret_lag_1",
+    "log_ret_lag_2",
+    "log_ret_lag_3",
+    "log_ret_lag_5",
+    "sma_10",
+    "ema_10",
+    "price_to_sma_10",
+    "price_to_ema_10",
+    "sma_20",
+    "ema_20",
+    "price_to_sma_20",
+    "price_to_ema_20",
+    "sma_50",
+    "ema_50",
+    "price_to_sma_50",
+    "price_to_ema_50",
+    "rsi_14",
+    "vol_5d",
+    "vol_20d",
+    "volume_ratio_20d",
+    "log_volume_change_1d",
+    "relative_return_1d",
+    "relative_return_5d",
+    "rolling_beta_20d",
+    "rolling_alpha_20d",
+    "news_sentiment_mean",
+    "news_sentiment_weighted",
+    "news_sentiment_std",
+    "news_impact_max",
+    "news_article_count",
+    "news_positive_ratio",
+    "news_negative_ratio"
+  ],
+  "cv_walk_forward_splits": 5,
+  "cv_metrics": {
+    "brier_score_mean": 0.2483,
+    "brier_score_std": 0.0059,
+    "accuracy_mean": 0.54,
+    "roc_auc_mean": 0.5083,
+    "log_loss_mean": 0.6897
+  },
+  "test_metrics": {
+    "accuracy": 0.5275,
+    "precision": 0.5306,
+    "recall": 0.5652,
+    "f1": 0.5474,
+    "roc_auc": 0.5072,
+    "brier_score": 0.2521,
+    "log_loss": 0.6973,
+    "sample_count": 91
+  },
+  "decision_threshold": 0.5,
+  "top_features": [
+    {
+      "feature": "vol_20d",
+      "importance": 112.485394
+    },
+    {
+      "feature": "sma_50",
+      "importance": 96.378718
+    },
+    {
+      "feature": "log_ret_lag_1",
+      "importance": 91.52984
+    },
+    {
+      "feature": "volume_ratio_20d",
+      "importance": 85.204354
+    },
+    {
+      "feature": "vol_5d",
+      "importance": 55.531652
+    },
+    {
+      "feature": "rolling_beta_20d",
+      "importance": 52.595138
+    },
+    {
+      "feature": "log_ret_1d",
+      "importance": 45.670558
+    },
+    {
+      "feature": "log_ret_lag_3",
+      "importance": 41.897746
+    },
+    {
+      "feature": "ema_10",
+      "importance": 41.000334
+    },
+    {
+      "feature": "log_ret_3d",
+      "importance": 39.77207
+    }
+  ],
+  "saved_model_path": "models\\MSFT_calibrated_model.joblib",
+  "calibration_curve_path": "reports\\MSFT_calibration_curve.png",
+  "trained_at": "2026-09-09T18:34:51.670148Z"
+}

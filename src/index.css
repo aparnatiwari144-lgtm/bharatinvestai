@@ -1,0 +1,241 @@
+@import 'tailwindcss';
+@import './styles/theme.css';
+
+:root {
+  --stock-up-color: var(--gain);
+  --stock-down-color: var(--loss);
+  --stock-accent-color: var(--primary);
+  --stock-accent-dark: var(--primary-dark);
+  --stock-accent-glow: var(--primary-glow);
+  --stock-bg-main: var(--bg);
+  --stock-bg-card: var(--card-bg);
+  --stock-bg-hover: var(--card-bg-hover);
+  --stock-border: var(--border);
+  --stock-border-hover: var(--border-hover);
+  --stock-success-bg: var(--gain-bg);
+  --stock-danger: var(--loss);
+  --stock-danger-bg: var(--loss-bg);
+  --stock-text-primary: var(--text);
+  --stock-text-secondary: var(--text-muted);
+  --stock-text-muted: var(--text-muted);
+}
+
+@theme {
+  /* Dynamic Theme Tokens mapped directly to active CSS variables */
+  --color-brand-red: var(--primary);
+  --color-brand-red-dark: var(--primary-dark);
+  --color-brand-red-glow: var(--primary-glow);
+  --color-brand-black: var(--bg);
+  --color-brand-card: var(--card-bg);
+  --color-brand-card-hover: var(--card-bg-hover);
+  --color-brand-border: var(--border);
+  --color-brand-border-hover: var(--border-hover);
+
+  /* Semantic State Colors */
+  --color-success: var(--gain);
+  --color-success-bg: var(--gain-bg);
+  --color-danger: var(--loss);
+  --color-danger-bg: var(--loss-bg);
+
+  /* Modern Theme Variables */
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-primary-glow: var(--primary-glow);
+  --color-accent: var(--accent);
+  --color-gain: var(--gain);
+  --color-loss: var(--loss);
+
+  /* Text Colors */
+  --color-text-primary: var(--text);
+  --color-text-secondary: var(--text-muted);
+  --color-text-muted: var(--text-muted);
+
+  /* Typography */
+  --font-heading: 'Oswald', 'Bebas Neue', 'Arial Narrow', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+/* Base Reset & Smoothness */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: transparent;
+  color: var(--text);
+  scroll-behavior: smooth;
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: transparent;
+  color: var(--text);
+  font-family: var(--font-body);
+  min-height: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+  background-color: transparent;
+  position: relative;
+}
+
+/* JetBrains Mono Number font utility */
+.font-mono-numbers {
+  font-family: 'JetBrains Mono', monospace;
+  font-feature-settings: 'tnum' on, 'zero' on;
+}
+
+/* Enhanced Glassmorphism Card System */
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.glass-panel-hover:hover {
+  background: var(--card-bg-hover);
+  border-color: var(--border-hover);
+  box-shadow: 0 12px 40px -10px var(--primary-glow);
+  transform: translateY(-4px);
+}
+
+/* Glow effects */
+.glow-red,
+.glow-primary {
+  box-shadow: 0 0 30px -5px var(--primary-glow);
+}
+
+.glow-red-lg,
+.glow-primary-lg {
+  box-shadow: 0 0 60px -10px var(--primary-glow);
+}
+
+.glow-green {
+  box-shadow: 0 0 30px -5px var(--gain-bg);
+}
+
+.text-glow-red,
+.text-glow-primary {
+  text-shadow: 0 0 24px var(--primary-glow);
+}
+
+.text-glow-green {
+  text-shadow: 0 0 24px rgba(34, 197, 94, 0.7);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+/* Keyframes & Animations */
+@keyframes red-pulse {
+  0%, 100% {
+    text-shadow: 0 0 15px var(--primary-glow), 0 0 30px var(--primary-glow);
+    color: var(--primary);
+  }
+  50% {
+    text-shadow: 0 0 25px var(--primary-glow), 0 0 45px var(--primary-glow);
+    color: var(--accent);
+  }
+}
+
+.animate-red-pulse {
+  animation: red-pulse 3s ease-in-out infinite;
+}
+
+@keyframes live-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.9); }
+}
+.animate-live-pulse {
+  animation: live-pulse 1.8s ease-in-out infinite;
+}
+
+/* Seamless infinite marquee: Track translates 0 to -100% continuously */
+@keyframes marquee-continuous {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-100%, 0, 0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  flex-shrink: 0;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-continuous 38s linear infinite;
+}
+
+.marquee-container:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Shine Sweep Animation for interactive cards */
+@keyframes shine-sweep {
+  0% { transform: translateX(-150%) skewX(-20deg); }
+  100% { transform: translateX(250%) skewX(-20deg); }
+}
+
+.group:hover .card-shine-effect {
+  animation: shine-sweep 1.2s ease-out;
+}
+
+/* Text Shimmer Effect */
+@keyframes text-shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.text-gradient-shimmer {
+  background: linear-gradient(90deg, #FFFFFF 0%, var(--accent) 50%, #FFFFFF 100%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: text-shimmer 6s linear infinite;
+}
+
+/* Live flash animation on stock quote update */
+@keyframes flash-green {
+  0% { background-color: var(--gain-bg); }
+  100% { background-color: transparent; }
+}
+
+@keyframes flash-red {
+  0% { background-color: var(--loss-bg); }
+  100% { background-color: transparent; }
+}
+
+.flash-up {
+  animation: flash-green 1.2s ease-out;
+}
+
+.flash-down {
+  animation: flash-red 1.2s ease-out;
+}

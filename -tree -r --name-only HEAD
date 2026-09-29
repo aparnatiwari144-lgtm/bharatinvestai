@@ -1,0 +1,5 @@
+[33m070d4c7[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Merge remote repository with BharatInvest AI project
+[33m0dced49[m feat: complete visual redesign, dual-track infinite marquee ticker, animated stock backdrop, and glassmorphic UI
+[33m9972303[m feat: add multi-theme system, animated stock backdrop, and fix auth and routing
+[33m23b7c31[m[33m ([m[1;31morigin/main[m[33m)[m Initial commit
+[33mfaee055[m feat: complete 3D redesign, StockBackground canvas animation, and clean Live Server safeguard

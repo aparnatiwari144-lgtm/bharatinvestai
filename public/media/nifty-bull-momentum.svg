@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bull-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040b07"/>
+      <stop offset="100%" stop-color="#020302"/>
+    </linearGradient>
+    <linearGradient id="area-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0.0"/>
+    </linearGradient>
+    <filter id="glow-green-path" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <style>
+    @keyframes pulse-dot {
+      0%, 100% { r: 6; opacity: 0.8; }
+      50% { r: 10; opacity: 1; filter: drop-shadow(0 0 10px #4ADE80); }
+    }
+    .trend-dot { animation: pulse-dot 2s ease-in-out infinite; }
+  </style>
+
+  <rect width="600" height="400" fill="url(#bull-bg)"/>
+
+  <!-- Header -->
+  <text x="30" y="45" fill="#FFFFFF" font-family="'Oswald', sans-serif" font-size="16" font-weight="bold" letter-spacing="1">NIFTY 50 BULL RUN TRAJECTORY</text>
+  <text x="570" y="45" fill="#22C55E" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="bold" text-anchor="end">24,832.15 (+0.78%)</text>
+  <line x1="30" y1="60" x2="570" y2="60" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <!-- Horizontal Reference Lines -->
+  <line x1="30" y1="120" x2="570" y2="120" stroke="#ffffff" stroke-opacity="0.05"/>
+  <line x1="30" y1="190" x2="570" y2="190" stroke="#ffffff" stroke-opacity="0.05"/>
+  <line x1="30" y1="260" x2="570" y2="260" stroke="#ffffff" stroke-opacity="0.05"/>
+
+  <!-- Gradient Area Under Curve -->
+  <path d="M 40 330 Q 140 320 200 270 T 360 210 T 480 130 L 540 100 L 540 350 L 40 350 Z" fill="url(#area-grad)"/>
+
+  <!-- Luminous Trend Line -->
+  <path d="M 40 330 Q 140 320 200 270 T 360 210 T 480 130 L 540 100" fill="none" stroke="#22C55E" stroke-width="3.5" filter="url(#glow-green-path)"/>
+
+  <!-- Rising Arrow Head at Peak -->
+  <polygon points="540,88 560,98 542,112 546,100" fill="#22C55E" filter="url(#glow-green-path)"/>
+
+  <!-- Live Pulse Dot -->
+  <circle cx="540" cy="100" r="7" fill="#86EFAC" class="trend-dot"/>
+
+  <!-- Floating Callout Card -->
+  <g transform="translate(380, 50)">
+    <rect width="180" height="42" rx="8" fill="#0A0A0E" stroke="#22C55E" stroke-opacity="0.4" stroke-width="1.2"/>
+    <text x="12" y="20" fill="#A1A1AA" font-family="'JetBrains Mono', monospace" font-size="10">INSTITUTIONAL MOMENTUM</text>
+    <text x="12" y="34" fill="#22C55E" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="bold">HIGH ACCUMULATION</text>
+  </g>
+
+  <!-- Metrics Bar -->
+  <g transform="translate(40, 365)" font-family="'JetBrains Mono', monospace" font-size="10" fill="#71717A">
+    <text x="0" y="0">OPEN: 24,680.40</text>
+    <text x="130" y="0">HIGH: 24,855.20</text>
+    <text x="260" y="0">LOW: 24,650.10</text>
+    <text x="390" y="0">INDIA VIX: 13.42 (-2.1%)</text>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+{
+  "TCS": [
+    { "type": "news", "text": "TCS reports a significant beat on Q2 margins, overcoming previous street concerns." },
+    { "type": "news", "text": "FII selling pressures IT sector, but TCS shows resilience with strong large-deal TCV." },
+    { "type": "macro", "text": "Nifty IT index underperforms the broader market due to US Fed rate cut delays." }
+  ],
+  "RELIANCE": [
+    { "type": "news", "text": "Reliance Jio announces major tariff hikes, expecting an ARPU boost of 15%." },
+    { "type": "news", "text": "O2C segment margins contract slightly due to volatile crude prices, offset by retail growth." },
+    { "type": "macro", "text": "Nifty Energy index surges as foreign institutional investors turn net buyers." }
+  ],
+  "HDFCBANK": [
+    { "type": "news", "text": "HDFC Bank posts strong Q2 deposit growth, easing concerns over the credit-deposit ratio." },
+    { "type": "news", "text": "Net interest margins expand by 10 bps QoQ as cost of funds stabilizes." },
+    { "type": "macro", "text": "Bank Nifty breaks key resistance levels on strong private bank participation." }
+  ],
+  "INFY": [
+    { "type": "news", "text": "Infosys cuts upper-end of revenue guidance, citing cautious client spending in BFSI." },
+    { "type": "news", "text": "Mega-deal win in Europe helps Infosys maintain a robust order book." },
+    { "type": "macro", "text": "Broader IT sector sees rotational profit booking ahead of US tech earnings." }
+  ],
+  "ICICIBANK": [
+    { "type": "news", "text": "ICICI Bank's asset quality continues to improve, with GNPA hitting a decadal low." },
+    { "type": "news", "text": "Strong retail credit growth fuels ICICI Bank's quarterly outperformance." },
+    { "type": "macro", "text": "Financials lead the market rally as DIIs pour funds into large-cap banks." }
+  ],
+  "SECTOR_TRENDS": [
+    { "type": "sector", "text": "Broad market sees risk-on sentiment with midcaps outperforming large caps." },
+    { "type": "sector", "text": "FMCG sector sees renewed interest due to predictions of a normal monsoon." },
+    { "type": "sector", "text": "Auto sales data points to rural recovery, boosting two-wheeler stocks." }
+  ]
+}

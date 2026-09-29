@@ -1,0 +1,109 @@
+{
+  "ticker": "TCS.NS",
+  "best_model_name": "LOGISTIC (sigmoid)",
+  "model_type": "logistic",
+  "calibration_method": "sigmoid",
+  "n_features": 36,
+  "feature_names": [
+    "log_ret_1d",
+    "log_ret_3d",
+    "log_ret_5d",
+    "log_ret_10d",
+    "log_ret_lag_1",
+    "log_ret_lag_2",
+    "log_ret_lag_3",
+    "log_ret_lag_5",
+    "sma_10",
+    "ema_10",
+    "price_to_sma_10",
+    "price_to_ema_10",
+    "sma_20",
+    "ema_20",
+    "price_to_sma_20",
+    "price_to_ema_20",
+    "sma_50",
+    "ema_50",
+    "price_to_sma_50",
+    "price_to_ema_50",
+    "rsi_14",
+    "vol_5d",
+    "vol_20d",
+    "volume_ratio_20d",
+    "log_volume_change_1d",
+    "relative_return_1d",
+    "relative_return_5d",
+    "rolling_beta_20d",
+    "rolling_alpha_20d",
+    "news_sentiment_mean",
+    "news_sentiment_weighted",
+    "news_sentiment_std",
+    "news_impact_max",
+    "news_article_count",
+    "news_positive_ratio",
+    "news_negative_ratio"
+  ],
+  "cv_walk_forward_splits": 5,
+  "cv_metrics": {
+    "brier_score_mean": 0.2553,
+    "brier_score_std": 0.013,
+    "accuracy_mean": 0.5087,
+    "roc_auc_mean": 0.4571,
+    "log_loss_mean": 0.7044
+  },
+  "test_metrics": {
+    "accuracy": 0.5827,
+    "precision": 0.4667,
+    "recall": 0.1228,
+    "f1": 0.1944,
+    "roc_auc": 0.5133,
+    "brier_score": 0.2444,
+    "log_loss": 0.6818,
+    "sample_count": 139
+  },
+  "decision_threshold": 0.5,
+  "top_features": [
+    {
+      "feature": "news_negative_ratio",
+      "importance": 0.224796
+    },
+    {
+      "feature": "log_ret_lag_5",
+      "importance": 0.163584
+    },
+    {
+      "feature": "relative_return_1d",
+      "importance": 0.163415
+    },
+    {
+      "feature": "relative_return_5d",
+      "importance": 0.161835
+    },
+    {
+      "feature": "log_ret_5d",
+      "importance": 0.122788
+    },
+    {
+      "feature": "rolling_alpha_20d",
+      "importance": 0.115763
+    },
+    {
+      "feature": "news_sentiment_weighted",
+      "importance": 0.10762
+    },
+    {
+      "feature": "news_article_count",
+      "importance": 0.084442
+    },
+    {
+      "feature": "price_to_sma_10",
+      "importance": 0.081807
+    },
+    {
+      "feature": "log_ret_lag_3",
+      "importance": 0.081482
+    }
+  ],
+  "saved_model_path": "models\\TCS.NS_calibrated_model.joblib",
+  "calibration_curve_path": "reports\\TCS.NS_calibration_curve.png",
+  "trained_at": "2026-09-12T05:37:27.546952Z"
+}

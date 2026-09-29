@@ -1,0 +1,18 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "frontend"]
+	url = https://github.com/Apoorv-0747/BharatInvestAI.git
+	fetch = +refs/heads/*:refs/remotes/frontend/*
+[user]
+	name = Apoorv Verma
+	email = apoorv.25b01010747@abes.ac.in
+[remote "origin"]
+	url = https://github.com/aparnatiwari144-lgtm/bharatinvestai.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "main"]
+	vscode-merge-base = origin/main

@@ -1,0 +1,109 @@
+{
+  "ticker": "RELIANCE.NS",
+  "best_model_name": "LGBM (uncalibrated)",
+  "model_type": "lgbm",
+  "calibration_method": "uncalibrated",
+  "n_features": 36,
+  "feature_names": [
+    "log_ret_1d",
+    "log_ret_3d",
+    "log_ret_5d",
+    "log_ret_10d",
+    "log_ret_lag_1",
+    "log_ret_lag_2",
+    "log_ret_lag_3",
+    "log_ret_lag_5",
+    "sma_10",
+    "ema_10",
+    "price_to_sma_10",
+    "price_to_ema_10",
+    "sma_20",
+    "ema_20",
+    "price_to_sma_20",
+    "price_to_ema_20",
+    "sma_50",
+    "ema_50",
+    "price_to_sma_50",
+    "price_to_ema_50",
+    "rsi_14",
+    "vol_5d",
+    "vol_20d",
+    "volume_ratio_20d",
+    "log_volume_change_1d",
+    "relative_return_1d",
+    "relative_return_5d",
+    "rolling_beta_20d",
+    "rolling_alpha_20d",
+    "news_sentiment_mean",
+    "news_sentiment_weighted",
+    "news_sentiment_std",
+    "news_impact_max",
+    "news_article_count",
+    "news_positive_ratio",
+    "news_negative_ratio"
+  ],
+  "cv_walk_forward_splits": 5,
+  "cv_metrics": {
+    "brier_score_mean": 0.2533,
+    "brier_score_std": 0.0174,
+    "accuracy_mean": 0.55,
+    "roc_auc_mean": 0.5774,
+    "log_loss_mean": 0.701
+  },
+  "test_metrics": {
+    "accuracy": 0.5036,
+    "precision": 0.4681,
+    "recall": 0.6984,
+    "f1": 0.5605,
+    "roc_auc": 0.5508,
+    "brier_score": 0.2506,
+    "log_loss": 0.6942,
+    "sample_count": 139
+  },
+  "decision_threshold": 0.5,
+  "top_features": [
+    {
+      "feature": "news_sentiment_weighted",
+      "importance": 175.50591
+    },
+    {
+      "feature": "log_volume_change_1d",
+      "importance": 167.997231
+    },
+    {
+      "feature": "log_ret_lag_1",
+      "importance": 160.60316
+    },
+    {
+      "feature": "relative_return_1d",
+      "importance": 134.21872
+    },
+    {
+      "feature": "ema_20",
+      "importance": 89.60904
+    },
+    {
+      "feature": "log_ret_lag_5",
+      "importance": 85.509309
+    },
+    {
+      "feature": "vol_20d",
+      "importance": 81.0595
+    },
+    {
+      "feature": "log_ret_3d",
+      "importance": 77.420449
+    },
+    {
+      "feature": "volume_ratio_20d",
+      "importance": 66.42035
+    },
+    {
+      "feature": "log_ret_lag_3",
+      "importance": 59.43087
+    }
+  ],
+  "saved_model_path": "models\\RELIANCE.NS_calibrated_model.joblib",
+  "calibration_curve_path": "reports\\RELIANCE.NS_calibration_curve.png",
+  "trained_at": "2026-09-12T05:35:52.065244Z"
+}

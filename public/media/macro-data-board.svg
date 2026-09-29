@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="board-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050508"/>
+      <stop offset="100%" stop-color="#020203"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="400" fill="url(#board-bg)"/>
+
+  <!-- Header -->
+  <text x="30" y="45" fill="#FFFFFF" font-family="'Oswald', sans-serif" font-size="16" font-weight="bold" letter-spacing="1">MACROECONOMIC VOLATILITY DASHBOARD</text>
+  <text x="570" y="45" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="12" text-anchor="end">NSE TICK FREQUENCY: 10ms</text>
+  <line x1="30" y1="60" x2="570" y2="60" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <!-- Metric Tile 1: INDIA VIX -->
+  <g transform="translate(30, 80)" font-family="'JetBrains Mono', monospace">
+    <rect width="255" height="110" rx="10" fill="#0A0A0F" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="20" y="32" fill="#71717A" font-size="11">VOLATILITY GAUGE</text>
+    <text x="20" y="55" fill="#FFFFFF" font-size="15" font-weight="bold">INDIA VIX</text>
+    <text x="20" y="90" fill="#22C55E" font-size="24" font-weight="bold">13.42</text>
+    <text x="120" y="88" fill="#22C55E" font-size="13" font-weight="bold">▼ -2.15%</text>
+    <text x="20" y="102" fill="#86EFAC" font-size="9">Market Calm / Risk-On</text>
+  </g>
+
+  <!-- Metric Tile 2: USD / INR -->
+  <g transform="translate(315, 80)" font-family="'JetBrains Mono', monospace">
+    <rect width="255" height="110" rx="10" fill="#0A0A0F" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="20" y="32" fill="#71717A" font-size="11">CURRENCY PAIR</text>
+    <text x="20" y="55" fill="#FFFFFF" font-size="15" font-weight="bold">USD / INR</text>
+    <text x="20" y="90" fill="#FFFFFF" font-size="24" font-weight="bold">₹83.85</text>
+    <text x="135" y="88" fill="#F87171" font-size="13" font-weight="bold">▲ +0.08%</text>
+    <text x="20" y="102" fill="#71717A" font-size="9">RBI Forex Reserves: $681B</text>
+  </g>
+
+  <!-- Metric Tile 3: BRENT CRUDE -->
+  <g transform="translate(30, 210)" font-family="'JetBrains Mono', monospace">
+    <rect width="255" height="110" rx="10" fill="#0A0A0F" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="20" y="32" fill="#71717A" font-size="11">GLOBAL COMMODITY</text>
+    <text x="20" y="55" fill="#FFFFFF" font-size="15" font-weight="bold">BRENT CRUDE OIL</text>
+    <text x="20" y="90" fill="#22C55E" font-size="24" font-weight="bold">$74.20</text>
+    <text x="135" y="88" fill="#22C55E" font-size="13" font-weight="bold">▼ -1.60%</text>
+    <text x="20" y="102" fill="#86EFAC" font-size="9">Soft Oil Favors Indian CAD</text>
+  </g>
+
+  <!-- Metric Tile 4: NIFTY IT -->
+  <g transform="translate(315, 210)" font-family="'JetBrains Mono', monospace">
+    <rect width="255" height="110" rx="10" fill="#0A0A0F" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="20" y="32" fill="#71717A" font-size="11">SECTOR BENCHMARK</text>
+    <text x="20" y="55" fill="#FFFFFF" font-size="15" font-weight="bold">NIFTY IT</text>
+    <text x="20" y="90" fill="#38BDF8" font-size="24" font-weight="bold">38,140.75</text>
+    <text x="160" y="88" fill="#F87171" font-size="13" font-weight="bold">▼ -1.24%</text>
+    <text x="20" y="102" fill="#93C5FD" font-size="9">US Fed Rate Cut Outlook</text>
+  </g>
+
+  <!-- Bottom Terminal Status -->
+  <rect x="30" y="340" width="540" height="32" rx="6" fill="#07070B" stroke="#ffffff" stroke-opacity="0.1"/>
+  <circle cx="50" cy="356" r="4" fill="#22C55E"/>
+  <text x="65" y="360" fill="#A1A1AA" font-family="'JetBrains Mono', monospace" font-size="11">
+    ALL GLOBAL GATEWAYS NOMINAL • LATENCY 14ms • SECURE TLS 1.3
+  </text>
+</svg>
