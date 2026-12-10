@@ -14,6 +14,9 @@ const authLimiter = rateLimit({
 });
 
 const JWT_SECRET = process.env.JWT_SECRET || 'bharatinvest_jwt_fallback_secret_key_2026';
+if (process.env.NODE_ENV === 'production' && !process.env.JWT_SECRET) {
+  console.warn('[Security Warning] JWT_SECRET is not set in production. Configure a strong JWT_SECRET environment variable.');
+}
 
 const generateToken = (userId) => {
   return jwt.sign({ userId }, JWT_SECRET, {

@@ -71,7 +71,7 @@ async function initializeDatabase() {
       const pool = new Pool({
         connectionString: databaseUrl,
         ssl: { rejectUnauthorized: false },
-        connectionTimeoutMillis: 5000,
+        connectionTimeoutMillis: 10000,
       });
 
       // Test connection

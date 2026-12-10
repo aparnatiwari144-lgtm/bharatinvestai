@@ -10,6 +10,7 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+build
 *.local
 .vercel
 *.zip
@@ -29,10 +30,15 @@ dist-ssr
 .env
 .env.*
 !.env.example
+**/.env
+**/.env.*
+!**/.env.example
 server/.env
 server/db/pgdata/
 server/db/data/
 ai-engine/venv/
 ai-engine/__pycache__/
 ai-engine/**/__pycache__/
+prediction-service/venv/
+prediction-service/**/__pycache__/
 server/node_modules/

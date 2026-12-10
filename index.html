@@ -12,10 +12,6 @@
     />
     <title>BharatInvest AI</title>
     <script>
-      // Silently redirect if opened on a local port other than Vite dev server (e.g. VS Code Live Server 5500/5502)
-      if (window.location.port && window.location.port !== '5173') {
-        window.location.replace("http://localhost:5173" + window.location.pathname + window.location.search);
-      }
       // Instant theme hydration before initial paint
       try {
         var savedTheme = localStorage.getItem('bharatinvest_theme') || 'midnight';

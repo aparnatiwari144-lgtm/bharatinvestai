@@ -1,8 +1,10 @@
 import axios from 'axios';
 
+const rawApiUrl = import.meta.env.VITE_API_URL || import.meta.env.VITE_API_BASE_URL || '/api';
+
 const axiosClient = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL || '/api',
-  timeout: 10000,
+  baseURL: rawApiUrl.replace(/\/+$/, ''),
+  timeout: 60000,
   headers: {
     'Content-Type': 'application/json',
   },
