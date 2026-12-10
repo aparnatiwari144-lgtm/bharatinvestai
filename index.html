@@ -17,6 +17,39 @@
         var savedTheme = localStorage.getItem('bharatinvest_theme') || 'midnight';
         document.documentElement.classList.add('theme-' + savedTheme);
       } catch (e) {}
+
+      // Handle VS Code Live Server (ports 5500-5502) without affecting Vite preview (4173) or production
+      (function () {
+        var liveServerPorts = ['5500', '5501', '5502'];
+        if (liveServerPorts.indexOf(window.location.port) === -1) return;
+        var target = 'http://localhost:5173' + window.location.pathname + window.location.search;
+        fetch('http://localhost:5173/', { mode: 'no-cors' })
+          .then(function () {
+            window.location.replace(target);
+          })
+          .catch(function () {
+            var renderGuide = function () {
+              document.body.style.background = '#050B18';
+              var root = document.getElementById('root');
+              if (!root) return;
+              root.innerHTML =
+                '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:#050B18;color:#F1F5F9;font-family:Inter,sans-serif;">' +
+                '<div style="max-width:520px;width:100%;background:#0A1428;border:1px solid rgba(120,160,255,0.25);border-radius:16px;padding:28px;box-shadow:0 20px 50px rgba(0,0,0,0.5);">' +
+                '<h1 style="margin:0 0 8px;font-size:22px;color:#3B82F6;">BharatInvest AI — Start Dev Server</h1>' +
+                '<p style="margin:0 0 16px;font-size:14px;line-height:1.6;color:#94A3B8;">VS Code Live Server (port ' + window.location.port + ') cannot compile React JSX. Run these two commands in VS Code Terminal, then open <b>http://localhost:5173</b>:</p>' +
+                '<pre style="background:#050B18;border:1px solid rgba(120,160,255,0.2);border-radius:10px;padding:12px 14px;font-family:JetBrains Mono,monospace;font-size:13px;color:#22D3EE;margin:0 0 18px;overflow:auto;">Terminal 1: node server/index.js\nTerminal 2: npm run dev</pre>' +
+                '<div style="display:flex;gap:12px;flex-wrap:wrap;">' +
+                '<a href="' + target + '" style="background:#3B82F6;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-size:13px;font-weight:600;">Open localhost:5173</a>' +
+                '<a href="https://bharatinvestai.vercel.app" style="background:rgba(255,255,255,0.08);color:#F1F5F9;text-decoration:none;padding:10px 16px;border-radius:8px;font-size:13px;font-weight:600;border:1px solid rgba(120,160,255,0.25);">Open Live Site</a>' +
+                '</div></div></div>';
+            };
+            if (document.readyState === 'loading') {
+              document.addEventListener('DOMContentLoaded', renderGuide);
+            } else {
+              renderGuide();
+            }
+          });
+      })();
     </script>
   </head>
   <body style="margin: 0; background-color: transparent; color: var(--text, #F1F5F9); font-family: 'Inter', sans-serif;">
